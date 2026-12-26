@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ankur Pal | BCA Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="projects.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <a class="initials" href="#top" aria-label="Ankur Pal">AP</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button type="button" id="theme">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/>
+      </svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/>
+      </svg>
+      <span id="modeLabel">Dark mode</span>
+    </button>
+  </header>
+  <main>
+    <section id="about" aria-label="About me">
+      <div>
+        <h1>Ankur Pal<span>.</span></h1>
+        <p>I’m a final-year BCA student learning web development and
+          video editing. Here are three small tools I use for practice.</p>
+        <section id="skills">
+          <h2>Skills</h2>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Basic JavaScript</li>
+            <li>Video editing</li>
+          </ul>
+        </section>
+      </div>
+      <figure>
+        <img src="surat.svg" width="480" height="230"
+             alt="Sketch of a cable bridge over the Tapi River">
+        <figcaption>Surat, Gujarat</figcaption>
+      </figure>
+    </section>
+
+    <section id="projects">
+      <h2>Small projects</h2>
+      <div class="cards">
+        <article>
+          <h3>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 12h1m6 0h1M8 17h1m6 0h1"/>
+            </svg>
+            Marks calculator
+          </h3>
+          <label>My marks
+            <input id="marks" type="number" min="0" value="68" step="any">
+          </label>
+          <label>Total marks
+            <input id="total" type="number" min="0" value="80" step="any">
+          </label>
+          <output id="percent" for="marks total"></output>
+        </article>
+
+        <article>
+          <h3>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 7h14l-2 15H7L5 7Zm7 5 3-10h4M6 13q3-2 6 0t6 0"/>
+            </svg>
+            Juice bill
+          </h3>
+          <label>Flavour
+            <select id="juice">
+              <option value="30">Lime — ₹30</option>
+              <option value="40" selected>Watermelon — ₹40</option>
+              <option value="60">Orange — ₹60</option>
+            </select>
+          </label>
+          <label>Glasses
+            <input type="number" id="glasses" min="1" max="99" value="2">
+          </label>
+          <output id="bill" for="juice glasses"></output>
+        </article>
+
+        <article id="video">
+          <h3>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/>
+            </svg>
+            Video checklist
+          </h3>
+          <label><input type="checkbox"> Check the start and end</label>
+          <label><input type="checkbox"> Check the sound</label>
+          <label><input type="checkbox"> Check the subtitles</label>
+          <output id="progress"></output>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div>
+        <h2>Contact</h2>
+        <p>What would you add to my video checklist?</p>
+        <small>This form shows a preview. It does not send email.</small>
+      </div>
+      <form method="post">
+        <label>Name
+          <input type="text" name="name" required autocomplete="name">
+        </label>
+        <label>Email
+          <input type="email" name="email" required autocomplete="email"
+                 aria-describedby="emailError">
+          <span id="emailError" role="alert"></span>
+        </label>
+        <label class="wide">Message
+          <textarea name="message" rows="3" required></textarea>
+        </label>
+        <button type="submit">Preview message</button>
+        <output class="wide" id="preview"></output>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <span>Ankur Pal</span>
+    <button type="button" id="back" hidden>
+      <span aria-hidden="true">↑</span> Back to top
+    </button>
+  </footer>
+</body>
+</html>

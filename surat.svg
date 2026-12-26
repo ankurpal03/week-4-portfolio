@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="230" viewBox="0 0 480 230">
+  <title>Surat, a bridge on the Tapi</title>
+  <style>
+    .night { display: none; }
+    @media (prefers-color-scheme: dark) {
+      .night { display: inline; }
+      .day { display: none; }
+      [stroke="#234e78"] { stroke: #9ed4dd; }
+      [fill="#fcfbf7"] { fill: #173841; }
+      [fill="#234e78"] { fill: #b6ecea; }
+      [stroke="#d08433"] { stroke: #fbd99b; }
+    }
+  </style>
+  <defs>
+    <pattern id="shade" width="4" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 6l4-6" stroke="#50769b" stroke-width=".8"/>
+    </pattern>
+    <g id="flats" stroke-width="1">
+      <path fill="#fcfbf7" d="M0 0v-28h10v-3h7v3h5v28m0-20h5v-17h3v-3h11v3h4V0m0-17h16V0"/>
+      <path fill="url(#shade)" d="M0-28h6V0H0zm27-9h6V0h-6z"/>
+      <path d="M10-24h2m4 0h2m-8 5h2m4 0h2m-8 5h2m4 0h2m-8 5h2m4 0h2m18-24h5m-5 4h5m-5 4h5m-5 4h5m-5 4h5m-5 4h5m7 0h7m-7 4h7"/>
+    </g>
+    <g id="tree" fill="#fcfbf7" stroke-width="1.2">
+      <path d="M0 0q2-16-3-31l2-1Q4-20 3 0Z"/>
+      <path d="M-2-32q-9-9-18 0 8-4 13 1-11-2-13 10 8-9 15-8-9 4-7 14 4-10 10-14 11 2 14 10-1-12-10-13 8-4 14-1-6-8-16-2 3-7 9-9-10 1-11 9-4-10-12-9 7 3 12 12Z"/>
+    </g>
+  </defs>
+  <!-- Watercolour sky and distant riverbank -->
+  <g class="night" fill="#ffebb3">
+    <path d="M375 26a38 38 0 1 0 39 53 36 36 0 0 1-39-53Z"/>
+    <path d="M77 39l2 6 6 2-6 2-2 6-2-6-6-2 6-2ZM302 16l2 5 5 2-5 2-2 5-2-5-5-2 5-2ZM430 36l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+    <circle cx="34" cy="67" r="2"/><circle cx="128" cy="21" r="2"/>
+    <circle cx="206" cy="74" r="2"/><circle cx="258" cy="28" r="2"/>
+    <circle cx="280" cy="53" r="1"/><circle cx="96" cy="60" r="1"/>
+    <circle cx="406" cy="20" r="1"/><circle cx="436" cy="86" r="1.5"/>
+  </g>
+  <circle class="day" cx="330" cy="96" r="51" fill="#f1bf6c"/>
+  <g stroke="#234e78" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M261 73h36m-28 5h22m72 25h51m-42 5h19" stroke="#fcfbf7" stroke-width="3"/>
+    <g opacity=".76">
+      <use href="#flats" transform="translate(21 154) scale(.89 1.23)"/>
+      <use href="#flats" transform="translate(61 156) scale(1 .82)"/>
+      <use href="#flats" transform="translate(227 157) scale(.7 .62)"/>
+      <use href="#flats" transform="translate(363 156) scale(.76 .93)"/>
+      <use href="#flats" transform="translate(409 156) scale(.73 1.43)"/>
+      <path d="M22 154l32-2 48 1 23-2 32 2 56-1 65 1 43-2 36 2 28-3 64 2"/>
+    </g>
+    <!-- Cables -->
+    <path stroke-width="1.1" d="M48 141L152 39l109 97M59 141l93-94 97 90M70 139l82-84 85 82M80 138l72-75 74 73M91 137l61-66 62 65M103 137l49-58 51 57M114 137l38-50 40 49M126 136l26-41 27 41"/>
+    <path stroke-width="1" d="M226 136l67-69 75 67m-133 2 58-62 66 60m-116 2 50-55 57 53m-99 2 42-48 48 46m-82 2 34-41 39 39m-65 2 26-34 30 32"/>
+    <!-- Towers -->
+    <g fill="#fcfbf7" stroke-width="2">
+      <path d="M135 146l14-116h6l15 116h-9l-9-76-8 76Z"/>
+      <path d="M280 143l11-84h4l12 84h-6l-8-53-7 53Z"/>
+    </g>
+    <path d="M151 35l-12 103m15-103 13 102m125-74-9 73m12-67 9 66M145 106h14m-16 3h17m129 3h10" stroke-width="1.2"/>
+    <!-- Deck, rails and piers -->
+    <path d="M22 145Q97 133 248 134l203-2v6l-222 3q-110 0-207 11Z" fill="#fcfbf7" stroke-width="2"/>
+    <path d="M20 150Q93 139 241 139l211-3M27 141q77-11 195-10l222-2" stroke-width="1.1"/>
+    <path d="M64 136v5m19-7v5m29-7v5m72-6v4m26-4v4m54-4v3m50-4v3m81-4v3m28-3v3"/>
+    <path d="M131 144l9 9v21h21v-21l9-10zm146-4 8 8v17h15v-17l7-8zm-210 8 5 6v12h10v-13l5-7zm303-9 6 7v14h10v-15l5-6z" fill="url(#shade)" stroke-width="1.8"/>
+    <path d="M140 153h21m124-5h15m-53-7 1 17m-9-16 1 16"/>
+    <use href="#tree" transform="translate(34 160) scale(1.4)"/>
+    <use href="#tree" transform="translate(54 159) scale(.9)"/>
+    <use href="#tree" transform="translate(436 159) scale(-1.05 1.05)"/>
+    <use href="#tree" transform="translate(452 158) scale(.75)"/>
+    <!-- Reflections and a boat -->
+    <path stroke-width="1.4" d="M13 160l84 1m-73 4h42m25 4h29m-74 4h36m30 2h77m-59 4 37-1m-30 5 23-1m-32 6h22m-4 5h25m27-35 76-1m-55 6h24m21 3 72-1m-57 5h39m-36 4h26m-13 4h11m43-15 113-3m-99 7h32m5 3h35m-52 5h30M78 198h35m-11 5h42m44-4h57m-27 4h52m29 0h39m-88 8h41m-80 4h20"/>
+    <path stroke="#d08433" stroke-width="2" d="M319 172h26m-37 5h51m-36 6h25m-34 5h18m13 0h16m-32 5h19m-29 5h15"/>
+    <path d="M190 181l52-2-10 9-32 1Z" fill="#234e78"/>
+    <path d="M213 182v-17l15 14h-15" fill="#fcfbf7" stroke-width="1.6"/>
+    <path d="M173 192h73m-48 3h31"/>
+    <path class="day" d="M210 43q6-1 10 5 2-8 10-9m11-13q5 0 7 4 4-6 9-6m-5 35q4-3 9 2 3-7 10-6M74 76q6 0 10 5 1-6 8-8" stroke-width="2"/>
+  </g>
+</svg>
